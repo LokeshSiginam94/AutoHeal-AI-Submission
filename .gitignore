@@ -1,0 +1,184 @@
+# ==================================================
+# AUTOHEAL AI 3.0
+# MASTER GIT IGNORE - PUBLIC RELEASE
+# ==================================================
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+!.env.production.example
+!.env.hosted.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+service-account.json
+service-account-*.json
+secrets.json
+secrets/
+.npmrc
+
+# Python dependencies and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.python-version
+
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Expo generated files
+.expo/
+.expo-shared/
+dist/
+web-build/
+
+# Next.js generated files
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Deployment caches
+.vercel/
+.netlify/
+
+# Temporary files and backups
+*.bak
+*.backup
+*.tmp
+*.temp
+*.log
+*.swp
+*.old
+*.orig
+*~
+backup/
+backups/
+*_folder_backup/
+logs/
+reports/
+
+# Testing output
+coverage/
+htmlcov/
+test-results/
+playwright-report/
+.coverage
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Sensitive database exports
+database_dump*
+data_dump*
+auth_dump*
+customer_export*
+orders_export*
+*.sql.gz
+*.dump
+*.backup.sql
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Temporary development scripts
+**/integrate_*.py
+**/optimize_*.py
+**/upgrade_*.py
+**/fix_*.py
+**/finalize_*.py
+**/diagnose_*.py
+**/inspect_*.py
+**/integrate_*.cjs
+**/finalize_*.cjs
+**/fix_*.cjs
+**/upgrade_*.cjs
+**/diagnose_*.cjs
+**/configure_admin_env.cjs
+
+# Development source snapshots
+**/*-before-*.txt
+**/*-backup.txt
+**/*_context.txt
+**/*_source.txt
+**/batch*.txt
+**/final_*.txt
+**/timeout_sources.txt
+**/recovery_contracts.txt
+**/checkout_backend_contract.txt
+**/catalog_integration_source.txt
+**/catalog_final_integration_source.txt
+
+# Root development-only files
+/*.txt
+/*.py
+/admin_polish.cjs
+/next.config.ts
+
+# Obsolete development utilities
+/customer/remove_customer_notifications.py
+
+# Accidental CMD-generated files
+/type
+/\[
+/{
+/{})
+/backend/dir
+/backend/findstr
+/customer/(
+/customer/{
+/customer/powershell
+/admin/cd
+/admin/npm
+/admin/next
+/admin/admin@0.1.0
+
+# Preserve dependency manifests
+!package.json
+!package-lock.json
+!requirements.txt
+
+# Preserve environment templates
+!.env.example
+!.env.production.example
+!.env.hosted.example
+
+# Preserve documentation and assets
+!README.md
+!docs/
+!docs/images/
+!docs/images/*.png
+!**/IMAGE-CREDITS.txt
+
+# ==================================================
+# END OF AUTOHEAL AI MASTER GIT IGNORE
+# ==================================================admin/env.local
+
+/admin/env.local

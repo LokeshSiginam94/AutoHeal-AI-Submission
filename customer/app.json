@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "AutoHeal Shop",
+    "slug": "autoheal-customer",
+    "version": "1.0.0",
+    "orientation": "default",
+    "scheme": "autoheal",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "description": "A connected shopping experience powered by AutoHeal AI.",
+    "android": {
+      "package": "com.autoheal.customer",
+      "versionCode": 1,
+      "edgeToEdgeEnabled": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.autoheal.customer"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "AutoHeal Shop",
+      "shortName": "AutoHeal",
+      "themeColor": "#122339",
+      "backgroundColor": "#FFFFFF",
+      "display": "standalone",
+      "favicon": "./assets/branding/autoheal-icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "icon": "./assets/branding/autoheal-icon.png"
+  }
+}
